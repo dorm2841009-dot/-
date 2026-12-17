@@ -1,0 +1,155 @@
+{
+  "config": {
+    "epochs": 12,
+    "n_train": 6000,
+    "n_test": 120,
+    "batch_size": 64,
+    "lr": 0.002,
+    "d_model": 96,
+    "nlayer": 3,
+    "clues": 50,
+    "eval_clues": "50,45,40,35",
+    "seed": 42,
+    "temperature": 0.0,
+    "skip_train": true,
+    "load_model": "课程报告附件/results/mdm_sudoku.pt"
+  },
+  "n_params": 271114,
+  "results_by_clues": {
+    "50": {
+      "vanilla": {
+        "exact_acc": 0.2916666666666667,
+        "cell_acc": 0.950925925925926,
+        "n_correct": 35
+      },
+      "top_prob": {
+        "exact_acc": 0.9,
+        "cell_acc": 0.9934156378600824,
+        "n_correct": 108
+      },
+      "top_margin": {
+        "exact_acc": 0.9,
+        "cell_acc": 0.9934156378600824,
+        "n_correct": 108
+      },
+      "caad": {
+        "exact_acc": 0.9,
+        "cell_acc": 0.9934156378600824,
+        "n_correct": 108
+      },
+      "cmad": {
+        "exact_acc": 0.9,
+        "cell_acc": 0.9934156378600824,
+        "n_correct": 108
+      },
+      "mrv": {
+        "exact_acc": 0.925,
+        "cell_acc": 0.9948559670781894,
+        "n_correct": 111
+      }
+    },
+    "45": {
+      "vanilla": {
+        "exact_acc": 0.13333333333333333,
+        "cell_acc": 0.9128600823045268,
+        "n_correct": 16
+      },
+      "top_prob": {
+        "exact_acc": 0.8333333333333334,
+        "cell_acc": 0.9882716049382716,
+        "n_correct": 100
+      },
+      "top_margin": {
+        "exact_acc": 0.8333333333333334,
+        "cell_acc": 0.9882716049382716,
+        "n_correct": 100
+      },
+      "caad": {
+        "exact_acc": 0.8333333333333334,
+        "cell_acc": 0.9882716049382716,
+        "n_correct": 100
+      },
+      "cmad": {
+        "exact_acc": 0.8333333333333334,
+        "cell_acc": 0.9882716049382716,
+        "n_correct": 100
+      },
+      "mrv": {
+        "exact_acc": 0.8083333333333333,
+        "cell_acc": 0.9881687242798354,
+        "n_correct": 97
+      }
+    },
+    "40": {
+      "vanilla": {
+        "exact_acc": 0.008333333333333333,
+        "cell_acc": 0.841358024691358,
+        "n_correct": 1
+      },
+      "top_prob": {
+        "exact_acc": 0.6,
+        "cell_acc": 0.968724279835391,
+        "n_correct": 72
+      },
+      "top_margin": {
+        "exact_acc": 0.6,
+        "cell_acc": 0.9684156378600823,
+        "n_correct": 72
+      },
+      "caad": {
+        "exact_acc": 0.6,
+        "cell_acc": 0.9682098765432099,
+        "n_correct": 72
+      },
+      "cmad": {
+        "exact_acc": 0.6166666666666667,
+        "cell_acc": 0.9679012345679012,
+        "n_correct": 74
+      },
+      "mrv": {
+        "exact_acc": 0.6333333333333333,
+        "cell_acc": 0.9639917695473251,
+        "n_correct": 76
+      }
+    },
+    "35": {
+      "vanilla": {
+        "exact_acc": 0.0,
+        "cell_acc": 0.7340534979423868,
+        "n_correct": 0
+      },
+      "top_prob": {
+        "exact_acc": 0.2916666666666667,
+        "cell_acc": 0.8954732510288066,
+        "n_correct": 35
+      },
+      "top_margin": {
+        "exact_acc": 0.2833333333333333,
+        "cell_acc": 0.8970164609053498,
+        "n_correct": 34
+      },
+      "caad": {
+        "exact_acc": 0.2916666666666667,
+        "cell_acc": 0.8963991769547325,
+        "n_correct": 35
+      },
+      "cmad": {
+        "exact_acc": 0.3,
+        "cell_acc": 0.8752057613168724,
+        "n_correct": 36
+      },
+      "mrv": {
+        "exact_acc": 0.3333333333333333,
+        "cell_acc": 0.8695473251028807,
+        "n_correct": 40
+      }
+    }
+  },
+  "paper_reference": {
+    "ARM (w/o ordering)": 9.73,
+    "ARM (with ordering)": 87.18,
+    "MDM (vanilla)": 6.88,
+    "MDM (Top probability)": 18.51,
+    "MDM (Top prob. margin)": 89.49
+  }
+}

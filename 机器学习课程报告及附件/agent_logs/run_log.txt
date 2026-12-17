@@ -1,0 +1,37 @@
+args: {'epochs': 12, 'n_train': 6000, 'n_test': 120, 'batch_size': 64, 'lr': 0.002, 'd_model': 96, 'nlayer': 3, 'clues': 50, 'eval_clues': '50,45,40,35', 'seed': 42, 'temperature': 0.0, 'skip_train': True, 'load_model': '课程报告附件/results/mdm_sudoku.pt'}
+torch 2.11.0+cpu, cuda=False
+
+已加载模型: 课程报告附件/results/mdm_sudoku.pt
+模型参数量: 271,114
+
+=== 复现结果 (clues=50, n=120) ===
+vanilla       exact= 29.17%  cell= 95.09%  (35/120)
+top_prob      exact= 90.00%  cell= 99.34%  (108/120)
+top_margin    exact= 90.00%  cell= 99.34%  (108/120)
+caad          exact= 90.00%  cell= 99.34%  (108/120)
+cmad          exact= 90.00%  cell= 99.34%  (108/120)
+mrv           exact= 92.50%  cell= 99.49%  (111/120)
+
+=== 复现结果 (clues=45, n=120) ===
+vanilla       exact= 13.33%  cell= 91.29%  (16/120)
+top_prob      exact= 83.33%  cell= 98.83%  (100/120)
+top_margin    exact= 83.33%  cell= 98.83%  (100/120)
+caad          exact= 83.33%  cell= 98.83%  (100/120)
+cmad          exact= 83.33%  cell= 98.83%  (100/120)
+mrv           exact= 80.83%  cell= 98.82%  (97/120)
+
+=== 复现结果 (clues=40, n=120) ===
+vanilla       exact=  0.83%  cell= 84.14%  (1/120)
+top_prob      exact= 60.00%  cell= 96.87%  (72/120)
+top_margin    exact= 60.00%  cell= 96.84%  (72/120)
+caad          exact= 60.00%  cell= 96.82%  (72/120)
+cmad          exact= 61.67%  cell= 96.79%  (74/120)
+mrv           exact= 63.33%  cell= 96.40%  (76/120)
+
+=== 复现结果 (clues=35, n=120) ===
+vanilla       exact=  0.00%  cell= 73.41%  (0/120)
+top_prob      exact= 29.17%  cell= 89.55%  (35/120)
+top_margin    exact= 28.33%  cell= 89.70%  (34/120)
+caad          exact= 29.17%  cell= 89.64%  (35/120)
+cmad          exact= 30.00%  cell= 87.52%  (36/120)
+mrv           exact= 33.33%  cell= 86.95%  (40/120)
